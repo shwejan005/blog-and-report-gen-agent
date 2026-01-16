@@ -1,0 +1,15 @@
+report_task:
+  description: >
+    Create a detailed report on {topic} covering key aspects such as background, current trends,
+    challenges, and future outlook.
+  expected_output: >
+    A 2000 word comprehensive report on {topic} with sections including an executive summary
+  agent: report_generator
+
+blog_task:
+  description: >
+    Write an engaging blog post on {topic} that highlights its significance, recent developments,
+    and practical implications for readers.
+  expected_output: >
+    A 1000 word blog post on {topic} with a catchy title, introduction, main content, and conclusion.
+  agent: blog_writer
